@@ -41,11 +41,13 @@ Players can be on different networks or in different houses. The game connects y
 
 ## Rules (short version)
 
-- Everyone gets **4 face-down cards**, and every round starts with an empty Discard pile. You can see your first two card slots until you draw your first card, even if someone swaps a card into them.
+- Everyone gets **4 face-down cards**, and every round starts with an empty Discard pile. You can see your first two cards until you draw your first card, even if someone swaps them into another hand. A card that replaces one of them stays hidden.
 - On your turn, tap the **Draw pile**. Then do one of these:
   - Drag the card onto one of your cards to **swap** them.
   - Drag it to the middle (the play area lights up when you can drop there) to **discard** it and use its **ability**.
-- **Lock (5, 6):** only the player who locked a card controls it. Its owner can't swap it, and only the locker can burn, toss or swap it.
+- **Lock (5, 6):** only the player who locked a card controls it, and its back turns that player's color. Its owner can't swap it, and only the locker can burn, toss or swap it. Each player can lock one card at a time: a new lock frees the old one.
+- **Abilities:** cards an ability touched stay highlighted 5 seconds longer, fading out. A card you look at with 7 to 10 stays visible for 5 seconds, then fades over 3 seconds.
+- At the end of a round, a duplicate that doesn't count gets a red X.
 - **Give a card:** after you burn another player's card, give them one of your cards, a card you locked, or a card from the Draw pile (tap the Draw pile, then their seat). With A or 2, if the player has no cards, tap the Draw pile, then their seat.
 - **Values:** A = 1, 2–10 = face value, J = 10, Q = 15, K = 20, **red King = −2**.
 - **Burn:** when the top Discard card matches a card on the table, anyone can drag that card onto the Discard pile.
