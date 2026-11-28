@@ -37,13 +37,16 @@ Players can be on different networks or in different houses. The game connects y
   - **Normal:** uses every ability and goes after the lowest scores. Forgets a card after 3 turns, sometimes burns the wrong card, and waits 1 second before burning.
   - **Hard:** never burns the wrong card and has a 50% chance to forget a card after 3 turns. Waits 1 second before burning. Goes after any player with 2 cards or fewer, otherwise the lowest score.
 - **Instruction bar:** shows what to do next and what each ability does. Off by default.
+- **Game end:** Score 100 (default) or Score 50, or 5 or 10 rounds. With a score limit, the game ends after the round where someone reaches it. The lowest total wins.
 
 ## Rules (short version)
 
-- Everyone gets **4 face-down cards**. In round 1, you can see your first two cards until your first move.
+- Everyone gets **4 face-down cards**, and every round starts with an empty Discard pile. You can see your first two card slots until you draw your first card, even if someone swaps a card into them.
 - On your turn, tap the **Draw pile**. Then do one of these:
   - Drag the card onto one of your cards to **swap** them.
-  - Drag it to the middle to **discard** it and use its **ability**.
+  - Drag it to the middle (the play area lights up when you can drop there) to **discard** it and use its **ability**.
+- **Lock (5, 6):** only the player who locked a card controls it. Its owner can't swap it, and only the locker can burn, toss or swap it.
+- **Give a card:** after you burn another player's card, give them one of your cards, a card you locked, or a card from the Draw pile (tap the Draw pile, then their seat). With A or 2, if the player has no cards, tap the Draw pile, then their seat.
 - **Values:** A = 1, 2–10 = face value, J = 10, Q = 15, K = 20, **red King = −2**.
 - **Burn:** when the top Discard card matches a card on the table, anyone can drag that card onto the Discard pile.
   - If you burn your own card by mistake, it still goes to the Discard pile. You get a new face-down card in its place and a warning. The new card flashes a red ⚠.
