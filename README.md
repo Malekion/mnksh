@@ -79,7 +79,7 @@ The host taps **Add bot** on an empty seat. Each bot seat has its own level (**E
   - If you burn your own card by mistake, it still goes to the Discard pile. You get a new face-down card in its place and a warning. The new card flashes a red ⚠.
   - If you burn another player's card by mistake, they see two new cards and keep one. You get the other one as your penalty card, without seeing it.
   - During an A, 2, 3 or 4 ability, dragging an opponent's card to the Discard pile uses the ability. If that card matches the Discard pile, it's a burn instead: you give them a card and your ability ends.
-  - Each wrong burn is a mistake and adds +3 points to your round total. 3 mistakes and you're out of the round. Mistake points don't count when checking whether the Stop caller has the lowest total. The results show your card points, then +3 in red for each mistake.
+  - Each wrong burn is a mistake. It adds no points: you only get the penalty card. 3 mistakes and you're out of the round.
 - **Stop streak:** if you call Stop correctly 2 or more rounds in a row, each of those rounds takes 5 points off your total. Scores never go below 0.
 - When your turn starts, you can draw right away.
 - Nobody can call **Stop** until every player has played 3 turns.
