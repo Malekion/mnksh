@@ -24,6 +24,8 @@ PC and phone players can join the same game. On a computer, the 📱 / 🖥️ b
    In the room, tap the colored square next to your name to pick one of 9 colors (magenta, pink and yellow are kept for the game itself). Colors someone else took are crossed out.
 4. The host keeps the game open until the match ends.
 
+**Spectators:** type the room code and tap **Watch** instead of **Join private game**. You can enter the lobby or a game that already started, without taking a seat. You see the table but never anyone's hidden cards, and you can't play, react or change anything.
+
 Players can be on different networks or in different houses. The game connects you over the internet.
 
 ### Advanced options (on the Create game page)
