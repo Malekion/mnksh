@@ -61,7 +61,7 @@ The host taps **Add bot** on an empty seat. Each bot seat has its own level (**E
 - The turn timer is a row of pieces, one per second, that switch off as time runs out.
 - Tap **AR / EN** at the top to switch between English and Egyptian Arabic. Each player picks their own language.
 - A bar at the top right (where the old instruction bar was), in the colour of the player who just played, shows that player's last turn in one row: "Malek [4] → Risha [her 10 with a bin]" for a toss, "Malek [9] → Akrm [face-down card with an eye]" for a spy, "Malek [5] → Kassem [sideways card with a lock]" for a lock, "Malek [face-down] → [the card he threw, with a bin]" when he swapped from his hand, "Malek [recycle] [his 10 with a bin]" for a plain draw and discard, and "Malek [A] → Akrm [6 with a bin] [hand giving a card]" for an A/2. The bin always sits on the card that went to the Discard pile. Burns made during that turn follow, by any player: a flame overlapping the burned card, or a yellow mistake triangle for a wrong burn.
-- Tap the smiley next to your name to send a reaction (😂 🔥 😡 👏 😱 👍). It pops up over your seat for everyone.
+- Tap the smiley next to your name to send a reaction (😂 🔥 😡 👏 😱 👍). It pops up over your seat for everyone. The angry 😡 also shows a random insult, either "يا حقيررر" or "يا معففن".
 - On phones that support it, the game vibrates on your turn, when you get a penalty, and when someone burns your card.
 - On your turn, tap the **Draw pile**. Then do one of these:
   - Drag the card onto one of your cards to **swap** them.
