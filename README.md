@@ -71,6 +71,8 @@ The host taps **Add bot** on an empty seat. Each bot seat has its own level (**E
 - On your turn, tap the **Draw pile**. Then do one of these:
   - Drag the card onto one of your cards to **swap** them.
   - Drag it to the middle (the play area lights up when you can drop there) to **discard** it and use its **ability**.
+- **Unlock (5, 6, J, Q, black K):** tapping a locked card with any of these abilities unlocks it instead of using the ability on it.
+- **Burn and give:** when you burn another player's card you can give them one of your own cards even if it is locked; it arrives unlocked.
 - **Lock (5, 6):** you see the card, and so does its owner, but nobody else does. Only the player who locked a card controls it, and its back turns that player's color. If the top Discard card matches a locked card and gets covered before the locker burns it, the card is shown to the whole table for 4 seconds, then it is unlocked. Its owner can't swap it, and only the locker can burn, toss or swap it. Each player can lock one card at a time: a new lock frees the old one. A player can have only 1 locked card in their hand: if they already have one, 5/6 only shows the card to everyone. The locked card's back takes the locker's color, with stripes in a darker shade of it. A player's last card can't be locked (5/6 only shows it to everyone), and a locked card unlocks by itself when it becomes its owner's last card.
 - **Abilities:** cards an ability touched stay highlighted 5 seconds longer, fading out. A card you look at with 7 to 10 stays visible for 5 seconds, then fades over 3 seconds. Players who can't see the card watch its back flip up.
 - At the end of a round, a duplicate that doesn't count gets a red X, both on the table and in the results. Two red Kings count −2 in total, not −4. A red King and a black King are not a pair: both count (18).
@@ -84,7 +86,7 @@ The host taps **Add bot** on an empty seat. Each bot seat has its own level (**E
   - If you burn your own card by mistake, it still goes to the Discard pile. You get a new face-down card in its place and a warning. The new card flashes a red ⚠.
   - If you burn another player's card by mistake, they see two new cards and keep one. You get the other one as your penalty card, without seeing it.
   - During an A, 2, 3 or 4 ability, dragging an opponent's card to the Discard pile uses the ability. If that card matches the Discard pile, it's a burn instead: you give them a card and your ability ends.
-  - Each wrong burn is a mistake. It adds no points: you only get the penalty card. 3 mistakes and you're out of the round.
+  - Each wrong burn is a mistake and also gives you the penalty card. The 1st mistake adds 2 points to your round score, the 2nd adds 4 points, and on the 3rd you're out of the round.
 - **Stop streak:** if you call Stop correctly 2 or more rounds in a row, each of those rounds takes 5 points off your total. Scores never go below 0.
 - When your turn starts, you can draw right away.
 - Nobody can call **Stop** until every player has played 3 turns.
