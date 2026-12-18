@@ -113,3 +113,13 @@ Online multiplayer still needs internet.
   Screens under 700px wide always use the phone layout.
 - Players connect to each other directly with **WebRTC**.
 - The game uses [ntfy.envs.net](https://ntfy.envs.net) to find rooms and set up connections, and public STUN/TURN servers to get through strict networks. There's no backend to run.
+
+## Version label (home page)
+
+The home page shows the live version under the logo, for example `Ver. 17.0R - 12/18/2026`.
+It is set in one line near the end of `<head>` in index.html: `window.MK_VER="Ver. 17.0R - 12/18/2026";`
+
+Every time you push an update to this repo, change that line first:
+- **Number:** add 1 to the main number for each live update (17 → 18). A second update on the same day adds to the part after the dot (18.0 → 18.1).
+- **Letter:** `R` if Risha made the update, `M` if Malekion made it.
+- **Date:** the day of the push, as MM/DD/YYYY.
